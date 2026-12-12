@@ -563,3 +563,21 @@ html[data-hop="on"] .hero .char { animation: float 5.5s ease-in-out infinite, fx
 .bd.poof .bd-in { animation: bdPoof .42s ease-in forwards; }
 @keyframes bdPoof { to { transform: scale(0, 0); opacity: 0; } }
 .bd-dust { position: fixed; z-index: 9996; width: 18px; height: 18px; border-radius: 50%; background: #d9cbb1; pointer-events: none; }
+
+/* ===== Character: wait until all its pictures are loaded, then show it (no blinking while loading) ===== */
+.char:not(.ready) { opacity: 0; animation: none !important; }
+html[data-hop="on"] .hero .char:not(.ready) { animation: none !important; }
+
+/* ===== Small phones ===== */
+@media (max-width: 600px) {
+  nav { padding: 10px 0; }
+  nav .wrap { flex-direction: column; gap: 2px; }
+  .logo { font-size: 1.1rem; }
+  .links { gap: 18px; font-size: 0.82rem; }
+  .hero, .page-head { padding-top: 120px; }
+  .fx-fl { display: none; width: 30px !important; opacity: 0.3 !important; }
+  .fx-fl:nth-child(-n+6), .fx-fl:nth-child(13), .fx-fl:nth-child(14) { display: block; }
+}
+
+/* keep the right links hidden on each page (the jiggle rule must not bring them back) */
+html[data-view="home"] .only-sub, html:not([data-view="home"]) .only-home { display: none !important; }

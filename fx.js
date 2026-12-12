@@ -105,6 +105,13 @@
     fx.floaters ? floatersOn() : floatersOff();
     fx.pencil ? pencilOn() : pencilOff();
   };
+  // Show the waving character only when all its pictures are ready (stops the blinking while it loads)
+  document.querySelectorAll(".char").forEach((ch) => {
+    const imgs = [...ch.querySelectorAll("img")];
+    const show = () => ch.classList.add("ready");
+    setTimeout(show, 5000);
+    Promise.all(imgs.map((im) => (im.decode ? im.decode().catch(() => {}) : Promise.resolve()))).then(show);
+  });
   window.FX_DEFAULTS = DEFAULTS;
   window.applyFx();
 })();
