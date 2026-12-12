@@ -581,3 +581,15 @@ html[data-hop="on"] .hero .char:not(.ready) { animation: none !important; }
 
 /* keep the right links hidden on each page (the jiggle rule must not bring them back) */
 html[data-view="home"] .only-sub, html:not([data-view="home"]) .only-home { display: none !important; }
+
+/* skill chips with logos */
+.tags span.skill { display: inline-flex; align-items: center; gap: 8px; }
+.sk-badge { width: 24px; height: 24px; border-radius: 7px; background: rgba(var(--gold-rgb), 0.16); color: var(--gold); font: 700 0.68rem/24px var(--sans); text-align: center; font-style: normal; }
+.sk-name { font-style: normal; }
+.tags span.skill.logo { padding: 8px 14px; }
+.tags span.skill.logo img { height: 30px; width: auto; max-width: 70px; object-fit: contain; display: block; }
+.tags span.skill.logo .sk-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* contact headings: always centred, and the hand-drawn line sits under the text */
+.contact h2 { width: fit-content; margin-left: auto; margin-right: auto; }
+html[data-sketch="on"] .contact h2 { background-position: center bottom; }

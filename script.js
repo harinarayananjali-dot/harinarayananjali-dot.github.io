@@ -100,6 +100,31 @@ function closeProject() {
 PV.addEventListener("click", (e) => { if (e.target === PV || e.target.closest(".pv-x")) closeProject(); });
 document.addEventListener("keydown", (e) => { if (e.key === "Escape" && PV.classList.contains("open")) closeProject(); });
 
+
+// ---------- Skill chips: show the software logo if art/logos/<name>.png (or svg, webp) exists ----------
+const LOGO_CACHE = {};
+const slugOf = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+function findLogo(slug) {
+  if (LOGO_CACHE[slug] !== undefined) return Promise.resolve(LOGO_CACHE[slug]);
+  const tries = ["png", "svg", "webp"].map((x) => `art/logos/${slug}.${x}`);
+  return tries.reduce((p, url) => p.then((found) => found || new Promise((res) => { const im = new Image(); im.onload = () => res(url); im.onerror = () => res(""); im.src = url; })), Promise.resolve("")).then((u) => (LOGO_CACHE[slug] = u));
+}
+function skillChip(name) {
+  const sp = document.createElement("span");
+  sp.className = "skill"; sp.title = name;
+  const w = name.trim().split(/\s+/);
+  const ini = (w.length > 1 ? w[0][0] + w[1][0] : name.slice(0, 2)).toUpperCase();
+  sp.innerHTML = '<b class="sk-badge"></b><em class="sk-name"></em>';
+  sp.querySelector(".sk-badge").textContent = ini;
+  sp.querySelector(".sk-name").textContent = name;
+  findLogo(slugOf(name)).then((url) => {
+    if (!url) return;
+    sp.classList.add("logo");
+    const im = document.createElement("img"); im.src = url; im.alt = name;
+    sp.replaceChild(im, sp.querySelector(".sk-badge"));
+  });
+  return sp;
+}
 // ---------- Settings: settings.js, plus live edits saved by the Edit panel ----------
 const BASE_JSON = JSON.stringify(window.SITE || {}); // an untouched copy of settings.js
 let S = JSON.parse(BASE_JSON);
@@ -316,7 +341,7 @@ function applySite() {
   $$("[data-skills]").forEach((box) => {
     if (!(S.skills && S.skills.length)) return;
     box.textContent = "";
-    S.skills.forEach((t) => { const sp = document.createElement("span"); sp.textContent = t; box.appendChild(sp); });
+    S.skills.forEach((t) => box.appendChild(skillChip(t)));
   });
 
   // Project cards (only rebuilt when that list changed)
