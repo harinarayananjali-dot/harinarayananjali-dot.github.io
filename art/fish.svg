@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+<defs>
+<filter id="s" filterUnits="userSpaceOnUse" x="0" y="0" width="240" height="240" color-interpolation-filters="sRGB">
+  <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="13" result="n"/>
+  <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+  <feMorphology in="rough" operator="dilate" radius="8" result="d"/>
+  <feGaussianBlur in="d" stdDeviation="2.5" result="b"/>
+  <feComponentTransfer in="b" result="edge"><feFuncA type="linear" slope="12" intercept="-4"/></feComponentTransfer>
+  <feFlood flood-color="#fffdf7"/>
+  <feComposite in2="edge" operator="in" result="white"/>
+  <feMerge result="sticker"><feMergeNode in="white"/><feMergeNode in="rough"/></feMerge>
+  <feDropShadow in="sticker" dx="0" dy="5" stdDeviation="4" flood-color="#3c2814" flood-opacity="0.28"/>
+</filter>
+</defs>
+<g filter="url(#s)" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(120.0 117.0) scale(0.9) translate(-120.0 -120.0)">
+<path d="M 80 82 Q 112 38 152 86 Z" fill="#e8884a" stroke="#1d1914" stroke-width="4" /><path d="M 96 166 Q 118 202 148 162 Z" fill="#e8884a" stroke="#1d1914" stroke-width="4" /><path d="M 170 122 L 220 82 Q 206 124 220 166 Z" fill="#e8884a" stroke="#1d1914" stroke-width="4" /><path d="M 28 126 C 56 70 138 66 176 122 C 138 178 56 182 28 126 Z" fill="#5b86b0" stroke="#1d1914" stroke-width="5" /><path d="M 72 92 Q 100 78 126 84" fill="none" stroke="#bcd3e8" stroke-width="5" /><path d="M 102 92 Q 118 124 102 156" fill="none" stroke="#1d1914" stroke-width="3.5" /><path d="M 130 90 Q 146 124 130 158" fill="none" stroke="#1d1914" stroke-width="3.5" /><path d="M 72 100 Q 82 124 72 148" fill="none" stroke="#1d1914" stroke-width="3.5" /><path d="M 32 130 Q 42 136 50 132" fill="none" stroke="#1d1914" stroke-width="3.5" /><circle cx="58" cy="112" r="8" fill="#f8f1e1" stroke="#1d1914" stroke-width="3.5"/><circle cx="58" cy="112" r="3.5" fill="#1d1914" stroke="#1d1914" stroke-width="0"/>
+</g>
+</g>
+</svg>

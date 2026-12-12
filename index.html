@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YOUR NAME | Animator and Rigging Artist</title>
+  <meta name="description" content="Portfolio of YOUR NAME, 3D animator and rigging artist.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Kalam:wght@400;700&family=Patrick+Hand&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <!-- Picks the right page before anything is drawn, so nothing flashes -->
+  <script>(function(){var h=location.hash.replace("#","").toLowerCase();document.documentElement.setAttribute("data-bg","grid");document.documentElement.setAttribute("data-view",h==="animation"||h==="rigging"?h:"home")})()</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor"></div>
+
+  <nav>
+    <div class="wrap">
+      <a href="#home" class="logo" data-site="logo">YOUR<span>.</span>NAME</a>
+      <div class="links">
+        <a href="#animation" data-nav="animation">Animation</a>
+        <a href="#rigging" data-nav="rigging">Rigging</a>
+        <a href="#about" class="only-home">About</a>
+        <a href="#contact" class="only-home">Contact</a>
+        <a href="#home" class="only-sub">Home</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ONE document, three "pages". Only one shows at a time, so changing page never reloads. -->
+  <div class="view" data-view="home">
+  <!-- HERO -->
+  <header class="hero">
+    <div class="wrap">
+      <div class="hero-text">
+        <h1 data-split>Hi, I am <em data-site="name">YOUR NAME</em></h1>
+        <p class="role"><b data-site="tagline">Animator and Rigging Artist</b>. I bring characters to life.</p>
+        <div class="buttons">
+          <a href="#animation" class="btn fill">See my animation</a>
+          <a href="#rigging" class="btn line">See my rigging</a>
+        </div>
+      </div>
+
+      <!-- Sticker collage. Each sticker bobs left and right. -->
+      <div class="collage">
+        <img class="st" alt="" src="art/star.svg"       style="--x:0%;--y:2%;--w:22%;--r:-12deg;--t:5.4s;--d:-0.5s">
+        <img class="st" alt="" src="art/sketchbook.svg" style="--x:-3%;--y:26%;--w:32%;--r:-8deg;--t:5.8s;--d:-3s">
+        <img class="st" alt="" src="art/spiral.svg"     style="--x:2%;--y:55%;--w:24%;--r:10deg;--t:5.2s;--d:-1.8s">
+        <img class="st" alt="" src="art/cat.svg"        style="--x:-1%;--y:76%;--w:28%;--r:-5deg;--t:4.6s;--d:-0.8s">
+        <img class="st" alt="" src="art/burst.svg"      style="--x:74%;--y:-2%;--w:26%;--r:10deg;--t:4.8s;--d:-1.2s">
+        <img class="st" alt="" src="art/fish.svg"       style="--x:72%;--y:20%;--w:28%;--r:5deg;--t:6s;--d:-2s">
+        <img class="st" alt="" src="art/eye.svg"        style="--x:74%;--y:46%;--w:26%;--r:-5deg;--t:5.6s;--d:-3.4s">
+        <img class="st" alt="" src="art/sun.svg"        style="--x:73%;--y:68%;--w:27%;--r:8deg;--t:6.2s;--d:-2.6s">
+        <div class="char" style="--x:20%;--y:0%;--w:56%">
+          <img class="fa" alt="Waving character" src="art/char-wave-a.png">
+          <img class="fb" alt="" src="art/char-wave-b.png">
+          <img class="spark" alt="" src="art/char-spark.png">
+          <img class="blink" alt="" src="art/char-blink.png">
+        </div>
+        <span class="note" style="left:30%;bottom:-9%">hover the stickers!</span>
+      </div>
+    </div>
+    <div class="scroll-hint"></div>
+  </header>
+
+  <!-- ROLES -->
+  <section>
+    <div class="wrap">
+      <img class="st deco" alt="" src="art/squiggle.svg" style="--x:72%;--y:-4%;--w:22%;--r:6deg;--t:5.5s">
+      <span class="eyebrow reveal" data-t="home.what-i-do">What I do</span>
+      <h2 class="reveal d1" data-t="home.pick-what-you-are-looking-fo">Pick what you are looking for</h2>
+      <p class="lead reveal d2">Each page has one short reel, so you see my best work fast.</p>
+      <div class="roles">
+        <a href="#animation" class="role-card reveal" data-prev="animation">
+          <img class="st" alt="" src="art/ball.svg" style="--r:6deg;--t:4.6s">
+          <div class="num">01</div>
+          <h3 data-t="home.animation">Animation</h3>
+          <p data-t="home.acting-body-mechanics-and-cl">Acting, body mechanics and clear, strong poses.</p>
+          <span class="go">Watch reel <i>→</i></span>
+        </a>
+        <a href="#rigging" class="role-card reveal d1" data-prev="rigging">
+          <img class="st" alt="" src="art/rig.svg" style="--r:-6deg;--t:5.2s;--d:-1.4s">
+          <div class="num">02</div>
+          <h3 data-t="home.rigging">Rigging</h3>
+          <p data-t="home.clean-easy-to-use-rigs-and-t">Clean, easy-to-use rigs and tools that save animators time.</p>
+          <span class="go">Watch reel <i>→</i></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED WORK (edit these in settings.js) -->
+  <section>
+    <div class="wrap">
+      <span class="eyebrow reveal" data-t="home.selected-work">Selected work</span>
+      <h2 class="reveal d1" data-t="home.latest-pieces">Latest pieces</h2>
+      <div class="grid pgrid" data-work="home"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap about">
+      <div class="portrait reveal" data-portrait>
+        <span class="ph">Your photo here<br>(optional)</span>
+        <img class="st" alt="" src="art/star.svg" style="--x:68%;--y:-10%;--w:34%;--r:12deg;--t:5s;--d:-1s">
+        <img class="st" alt="" src="art/cat.svg"  style="--x:-12%;--y:72%;--w:38%;--r:-8deg;--t:5.6s;--d:-2.2s">
+      </div>
+      <div>
+        <span class="eyebrow reveal" data-t="home.about-me">About me</span>
+        <h2 class="reveal d1" data-t="home.a-little-about-me">A little about me</h2>
+        <p class="reveal d2" data-site="about1">I am a 3rd-year animation student.</p>
+        <p class="reveal d3" data-site="about2">I use Maya and Unreal Engine.</p>
+        <div class="tags reveal d3" data-skills><span>Maya</span><span>Unreal Engine</span><span>Advanced Skeleton</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <img class="st deco" alt="" src="art/pencil.svg" style="--x:2%;--y:0%;--w:16%;--r:-8deg;--t:5s">
+      <img class="st deco" alt="" src="art/clapper.svg" style="--x:82%;--y:2%;--w:16%;--r:8deg;--t:5.8s;--d:-2s">
+      <span class="eyebrow reveal" data-t="home.contact">Contact</span>
+      <h2 class="reveal d1" data-t="home.let-us-work-together">Let us work together</h2>
+      <a class="mail reveal d2" href="mailto:youremail@example.com" data-site="email">youremail@example.com</a>
+      <div class="socials reveal d3" data-socials></div>
+    </div>
+  </section>
+  </div>
+
+  <div class="view" data-view="animation">
+  <header class="page-head">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow" data-t="animation.reel">Reel</span>
+        <h1 data-split>Character <em>Animation</em></h1>
+        <p class="lead" style="margin-top:18px" data-t="animation.acting-body-mechanics-and-st">Acting, body mechanics and strong poses. Best shots first.</p>
+      </div>
+      <div class="collage small">
+        <img class="st" alt="" src="art/ball.svg"    style="--x:4%;--y:6%;--w:38%;--r:-8deg;--t:4.6s;--d:-0.6s">
+        <img class="st" alt="" src="art/clapper.svg" style="--x:40%;--y:0%;--w:40%;--r:6deg;--t:5.6s;--d:-2s">
+        <img class="st" alt="" src="art/pencil.svg"  style="--x:56%;--y:46%;--w:40%;--r:-4deg;--t:5s;--d:-1.2s">
+        <img class="st" alt="" src="art/star.svg"    style="--x:14%;--y:52%;--w:28%;--r:12deg;--t:4.2s;--d:-3s">
+      </div>
+    </div>
+  </header>
+
+  <section style="padding-top:20px">
+    <div class="wrap">
+      <!-- Put your reel link in settings.js (reels > animation) -->
+      <div class="reel reveal" data-reel="animation">
+        <div class="empty"><div><b>Animation reel coming soon</b>Add your video link in settings.js</div></div>
+      </div>
+
+      <div class="tags reveal"><span>Maya</span><span>Acting</span><span>Body mechanics</span><span>Polish</span></div>
+
+      <h2 class="reveal" style="margin-top:90px" data-t="animation.projects">Projects</h2>
+      <div class="grid pgrid" data-work="animation"></div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="wrap">
+      <img class="st deco" alt="" src="art/cat.svg" style="--x:4%;--y:0%;--w:16%;--r:-8deg;--t:5s">
+      <img class="st deco" alt="" src="art/sun.svg" style="--x:80%;--y:0%;--w:17%;--r:8deg;--t:5.8s;--d:-2s">
+      <h2 class="reveal" data-t="animation.like-what-you-see">Like what you see?</h2>
+      <a class="mail reveal d1" href="mailto:youremail@example.com" data-site="email">youremail@example.com</a>
+      <div class="socials reveal d2" data-socials></div>
+      <p class="reveal d2" style="margin-top:26px"><a href="#rigging" class="btn line">Also see my rigging →</a></p>
+    </div>
+  </section>
+  </div>
+
+  <div class="view" data-view="rigging">
+  <header class="page-head">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow" data-t="rigging.reel">Reel</span>
+        <h1 data-split>Character <em>Rigging</em></h1>
+        <p class="lead" style="margin-top:18px" data-t="rigging.clean-rigs-and-tools-that-ma">Clean rigs and tools that make animators faster.</p>
+      </div>
+      <div class="collage small">
+        <img class="st" alt="" src="art/rig.svg"        style="--x:2%;--y:4%;--w:42%;--r:-6deg;--t:5s;--d:-0.6s">
+        <img class="st" alt="" src="art/sketchbook.svg" style="--x:44%;--y:2%;--w:38%;--r:8deg;--t:5.8s;--d:-2s">
+        <img class="st" alt="" src="art/spark.svg"      style="--x:78%;--y:50%;--w:20%;--r:0deg;--t:4s;--d:-1.2s">
+        <img class="st" alt="" src="art/burst.svg"      style="--x:30%;--y:50%;--w:30%;--r:10deg;--t:4.6s;--d:-3s">
+      </div>
+    </div>
+  </header>
+
+  <section style="padding-top:20px">
+    <div class="wrap">
+      <!-- Put your reel link in settings.js (reels > rigging) -->
+      <div class="reel reveal" data-reel="rigging">
+        <div class="empty"><div><b>Rigging reel coming soon</b>Add your video link in settings.js</div></div>
+      </div>
+
+      <div class="tags reveal"><span>Maya</span><span>Advanced Skeleton</span><span>Python tools</span><span>Unreal export</span></div>
+
+      <h2 class="reveal" style="margin-top:90px" data-t="rigging.rigs-and-tools">Rigs and tools</h2>
+      <div class="grid pgrid" data-work="rigging"></div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="wrap">
+      <img class="st deco" alt="" src="art/rig.svg" style="--x:4%;--y:0%;--w:17%;--r:-8deg;--t:5s">
+      <img class="st deco" alt="" src="art/eye.svg" style="--x:80%;--y:4%;--w:17%;--r:8deg;--t:5.8s;--d:-2s">
+      <h2 class="reveal" data-t="rigging.need-a-rig">Need a rig?</h2>
+      <a class="mail reveal d1" href="mailto:youremail@example.com" data-site="email">youremail@example.com</a>
+      <div class="socials reveal d2" data-socials></div>
+      <p class="reveal d2" style="margin-top:26px"><a href="#animation" class="btn line">Also see my animation →</a></p>
+    </div>
+  </section>
+  </div>
+
+  <div class="pv" id="pv" aria-hidden="true"><div class="pv-in"><button class="pv-x" aria-label="Close">×</button><div class="pv-body"></div></div></div>
+
+  <footer>© 2026 <span data-site="name">YOUR NAME</span>. All rights reserved.</footer>
+  <script src="settings.js"></script>
+  <script src="script.js"></script>
+  <script src="fx.js"></script>
+  <script src="builders.js"></script>
+  </body>
+</html>

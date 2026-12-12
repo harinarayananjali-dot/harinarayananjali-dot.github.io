@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+<defs>
+<filter id="s" filterUnits="userSpaceOnUse" x="0" y="0" width="240" height="240" color-interpolation-filters="sRGB">
+  <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="9" result="n"/>
+  <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+  <feMorphology in="rough" operator="dilate" radius="8" result="d"/>
+  <feGaussianBlur in="d" stdDeviation="2.5" result="b"/>
+  <feComponentTransfer in="b" result="edge"><feFuncA type="linear" slope="12" intercept="-4"/></feComponentTransfer>
+  <feFlood flood-color="#fffdf7"/>
+  <feComposite in2="edge" operator="in" result="white"/>
+  <feMerge result="sticker"><feMergeNode in="white"/><feMergeNode in="rough"/></feMerge>
+  <feDropShadow in="sticker" dx="0" dy="5" stdDeviation="4" flood-color="#3c2814" flood-opacity="0.28"/>
+</filter>
+</defs>
+<g filter="url(#s)" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(120.0 117.0) scale(0.9) translate(-120.0 -120.0)">
+<path d="M 120.0 20.0 L 132.9 63.5 L 157.3 42.5 L 156.2 74.7 L 198.2 57.7 L 172.3 94.8 L 203.8 100.9 L 178.0 120.0 L 217.5 142.3 L 172.3 145.2 L 187.2 173.6 L 156.2 165.3 L 163.4 210.1 L 132.9 176.5 L 120.0 206.0 L 107.1 176.5 L 76.6 210.1 L 83.8 165.3 L 52.8 173.6 L 67.7 145.2 L 22.5 142.3 L 62.0 120.0 L 36.2 100.9 L 67.7 94.8 L 41.8 57.7 L 83.8 74.7 L 82.7 42.5 L 107.1 63.5 Z" fill="#e8b03e" stroke="#1d1914" stroke-width="5" /><circle cx="120" cy="120" r="46" fill="#e8884a" stroke="#1d1914" stroke-width="5"/><path d="M 123.0 120.0 L 123.3 120.5 L 123.4 121.1 L 123.5 121.8 L 123.4 122.5 L 123.2 123.2 L 122.8 123.9 L 122.3 124.6 L 121.7 125.2 L 120.9 125.7 L 120.0 126.1 L 119.0 126.3 L 117.9 126.4 L 116.8 126.2 L 115.7 125.9 L 114.6 125.4 L 113.6 124.6 L 112.7 123.7 L 111.9 122.6 L 111.3 121.4 L 110.9 120.0 L 110.7 118.5 L 110.7 117.0 L 111.0 115.4 L 111.6 113.9 L 112.5 112.5 L 113.5 111.1 L 114.9 109.9 L 116.4 109.0 L 118.1 108.2 L 120.0 107.8 L 122.0 107.6 L 124.0 107.8 L 126.0 108.3 L 127.9 109.1 L 129.7 110.3 L 131.4 111.7 L 132.8 113.5 L 133.9 115.5 L 134.8 117.7 L 135.3 120.0 L 135.4 122.4 L 135.1 124.9 L 134.4 127.4 L 133.3 129.7 L 131.9 131.9 L 130.1 133.8 L 127.9 135.5 L 125.5 136.9 L 122.8 137.8 L 120.0 138.3 L 117.1 138.4 L 114.1 138.0 L 111.3 137.2 L 108.5 135.8 L 105.9 134.1 L 103.7 131.9 L 101.7 129.3 L 100.2 126.4 L 99.2 123.3 L 98.6 120.0 L 98.6 116.6 L 99.1 113.2 L 100.1 109.9 L 101.7 106.7 L 103.8 103.8 L 106.3 101.2 L 109.3 99.0 L 112.6 97.3 L 116.2 96.1 L 120.0 95.5 L 123.9 95.5 L 127.8 96.1 L 131.5 97.4 L 135.1 99.2 L 138.4 101.6 L 141.3 104.5 L 143.7 107.9 L 145.6 111.7 L 146.9 115.7 L 147.5 120.0 L 147.5 124.4 L 146.8 128.7 L 145.4 132.9 L 143.3 136.9 L 140.6 140.6 L 137.3 143.8 L 133.5 146.5 L 129.3 148.5" fill="none" stroke="#1d1914" stroke-width="4" />
+</g>
+</g>
+</svg>

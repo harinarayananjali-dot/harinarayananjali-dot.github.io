@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+<defs>
+<filter id="s" filterUnits="userSpaceOnUse" x="0" y="0" width="240" height="240" color-interpolation-filters="sRGB">
+  <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="25" result="n"/>
+  <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+  <feMorphology in="rough" operator="dilate" radius="8" result="d"/>
+  <feGaussianBlur in="d" stdDeviation="2.5" result="b"/>
+  <feComponentTransfer in="b" result="edge"><feFuncA type="linear" slope="12" intercept="-4"/></feComponentTransfer>
+  <feFlood flood-color="#fffdf7"/>
+  <feComposite in2="edge" operator="in" result="white"/>
+  <feMerge result="sticker"><feMergeNode in="white"/><feMergeNode in="rough"/></feMerge>
+  <feDropShadow in="sticker" dx="0" dy="5" stdDeviation="4" flood-color="#3c2814" flood-opacity="0.28"/>
+</filter>
+</defs>
+<g filter="url(#s)" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(120.0 117.0) scale(0.9) translate(-120.0 -120.0)">
+<g transform="translate(120 120) scale(1.15) translate(-107 -129)"><rect x="36" y="168" width="32" height="32" rx="4" fill="#cfe6e1" stroke="#3f8f86" stroke-width="5"/><circle cx="146" cy="90" r="32" fill="#cfe6e1" stroke="#3f8f86" stroke-width="6"/><path d="M 52.0 184.0 L 73.2 173.7 L 96.0 124.0 L 55.4 160.7 Z" fill="#e8b03e" stroke="#1d1914" stroke-width="4" /><path d="M 96.0 124.0 L 116.2 123.6 L 146.0 90.0 L 103.8 105.4 Z" fill="#e8b03e" stroke="#1d1914" stroke-width="4" /><circle cx="52" cy="184" r="11" fill="#f8f1e1" stroke="#1d1914" stroke-width="4"/><circle cx="96" cy="124" r="11" fill="#f8f1e1" stroke="#1d1914" stroke-width="4"/><circle cx="146" cy="90" r="11" fill="#f8f1e1" stroke="#1d1914" stroke-width="4"/><path d="M 102 90 L 110 90" fill="none" stroke="#3f8f86" stroke-width="4"/></g>
+</g>
+</g>
+</svg>

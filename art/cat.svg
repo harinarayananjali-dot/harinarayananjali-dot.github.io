@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+<defs>
+<filter id="s" filterUnits="userSpaceOnUse" x="0" y="0" width="240" height="240" color-interpolation-filters="sRGB">
+  <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="19" result="n"/>
+  <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+  <feMorphology in="rough" operator="dilate" radius="8" result="d"/>
+  <feGaussianBlur in="d" stdDeviation="2.5" result="b"/>
+  <feComponentTransfer in="b" result="edge"><feFuncA type="linear" slope="12" intercept="-4"/></feComponentTransfer>
+  <feFlood flood-color="#fffdf7"/>
+  <feComposite in2="edge" operator="in" result="white"/>
+  <feMerge result="sticker"><feMergeNode in="white"/><feMergeNode in="rough"/></feMerge>
+  <feDropShadow in="sticker" dx="0" dy="5" stdDeviation="4" flood-color="#3c2814" flood-opacity="0.28"/>
+</filter>
+</defs>
+<g filter="url(#s)" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(120.0 117.0) scale(0.9) translate(-120.0 -120.0)">
+<path d="M 52 120 L 54 52 L 98 82 Q 120 76 142 82 L 186 52 L 188 120 Q 190 192 120 194 Q 50 192 52 120 Z" fill="#e8884a" stroke="#1d1914" stroke-width="5" /><path d="M 66 90 L 67 66 L 84 80 Z" fill="#e68f9b" stroke="#1d1914" stroke-width="3" /><path d="M 174 90 L 173 66 L 156 80 Z" fill="#e68f9b" stroke="#1d1914" stroke-width="3" /><ellipse cx="120" cy="152" rx="36" ry="26" fill="#f8f1e1" stroke="none" stroke-width="0" /><path d="M 120 92 L 120 108" fill="none" stroke="#1d1914" stroke-width="4.5"/><path d="M 106 95 L 108 108" fill="none" stroke="#1d1914" stroke-width="4.5"/><path d="M 134 95 L 132 108" fill="none" stroke="#1d1914" stroke-width="4.5"/><ellipse cx="92" cy="124" rx="7" ry="10" fill="#1d1914" stroke="none" stroke-width="0" /><ellipse cx="148" cy="124" rx="7" ry="10" fill="#1d1914" stroke="none" stroke-width="0" /><circle cx="94" cy="120" r="2.5" fill="#ffffff" stroke="none" stroke-width="0"/><circle cx="150" cy="120" r="2.5" fill="#ffffff" stroke="none" stroke-width="0"/><path d="M 112 139 L 128 139 L 120 149 Z" fill="#e68f9b" stroke="#1d1914" stroke-width="3" /><path d="M 120 149 L 120 156 M 120 156 Q 108 166 98 158 M 120 156 Q 132 166 142 158" fill="none" stroke="#1d1914" stroke-width="3.5" /><path d="M 84 150 L 46 142" fill="none" stroke="#1d1914" stroke-width="3"/><path d="M 84 158 L 46 164" fill="none" stroke="#1d1914" stroke-width="3"/><path d="M 156 150 L 194 142" fill="none" stroke="#1d1914" stroke-width="3"/><path d="M 156 158 L 194 164" fill="none" stroke="#1d1914" stroke-width="3"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,36 @@
+TWO VERSIONS OF THE SITE
+  index.html  = the LIVE site. Locked. No editing code. This is what you upload.
+  edit.html   = the same site with editing ON. Click any text to change it.
+                Open it with Start_edit.bat. NEVER upload edit.html or editor.js.
+  When you are happy, press "Save settings.js" (bottom left), and put the
+  downloaded settings.js in this folder, replacing the old one.
+  Start_site.bat shows the live version, to check it before uploading.
+
+YOUTUBE VIDEOS: they do not play when you double-click index.html (YouTube blocks it, Error 153).
+Double-click Start_site.bat instead. It opens the site at http://localhost:8000 where videos play.
+It also works once the site is online.
+
+YOUR PORTFOLIO WEBSITE
+
+1. Unzip. Keep everything together in one folder.
+2. Double-click index.html to see your site.
+3. Click "Edit site" (bottom right) to change name, email, photo,
+   links, reels and pieces. The page changes live.
+   Click "Download settings.js" and put that file in this folder
+   (replace the old one) to keep your edits for good.
+4. You can also edit settings.js in Notepad.
+5. Your photo goes in the "art" folder. Write its name in the panel,
+   like art/hari.jpg
+
+PICTURES: in the Edit panel, open "Pictures on the page" and drop images in,
+or drop them straight onto the page. Drag to move, round dots to resize/turn.
+Your photo: drop it in "About you". Then click "Download settings.js" and
+replace the old one, or the pictures are only kept in this browser.
+
+The whole site is now ONE page: index.html. Animation and Rigging are
+inside it, so changing page never reloads (no flash).
+
+IMPORTANT: copy your own settings.js into this folder (next to index.html).
+
+To remove the Edit panel later: delete editor.js, and delete the line
+<script src="editor.js"></script> at the bottom of index.html.
